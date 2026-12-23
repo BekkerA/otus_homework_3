@@ -329,8 +329,6 @@ class TestPersistence:
 # =====================================================================
 
 class TestJsonStorage:
-    """Тесты низкоуровневого хранилища."""
-
     def test_load_missing_file(self, tmp_path):
         s = JsonStorage(tmp_path / "missing.json")
         assert s.load() == {"contacts": {}, "max_id": 0}
